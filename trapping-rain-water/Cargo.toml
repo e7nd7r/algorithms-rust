@@ -1,0 +1,8 @@
+[package]
+name = "trapping-rain-water"
+version = "0.1.0"
+edition.workspace = true
+
+[lib]
+# Doc comments hold problem statements, not runnable examples.
+doctest = false
