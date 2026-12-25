@@ -1,14 +1,50 @@
-[package]
-name = "algorithms-rust"
-version = "0.1.0"
+[workspace]
+resolver = "2"
+members = [
+    "add-two-numbers",
+    "anagram-groups",
+    "binary-search",
+    "car-fleet",
+    "container-most-water",
+    "contains-duplicate",
+    "copy-with-random-pointer",
+    "daily-temperatures",
+    "decorator-macros",
+    "encode-decode",
+    "eval-polish-notation",
+    "find-duplicate",
+    "generate-parenthesis",
+    "koko-eating-bananas",
+    "largest-rectangle-histogram",
+    "learning-series",
+    "list-has-cycle",
+    "longest-common-prefix",
+    "longest-consecutive",
+    "lru-cache",
+    "merge-k-sorted-lists",
+    "merge-linked-list",
+    "min-stack",
+    "minimum-rotated-array",
+    "product-except-self",
+    "remove-nth-node-from-end",
+    "remove-vowels",
+    "reorder-list",
+    "reverse-linked-list",
+    "reverse-linked-list-k-group",
+    "search-2d-matrix",
+    "search-rotated",
+    "three-sum",
+    "time-based-key-value",
+    "top-k-elements",
+    "trapping-rain-water",
+    "two-sum",
+    "two-sum-2",
+    "valid-anagram",
+    "valid-palindrome",
+    "valid-parenthesis",
+    "valid-sudoku",
+    "wildcard-pattern-matching",
+]
+
+[workspace.package]
 edition = "2021"
-
-# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
-
-[dependencies]
-chrono = "0.4.38"
-mockall = "0.13.0"
-proc-macro2 = "1.0.86"
-quote = "1.0.37"
-syn = { version = "2.0.76", features = ["full"] }
-decorator_macros = { path = "./decorator_macros" }
