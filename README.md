@@ -19,7 +19,7 @@ cargo test -p two-sum     # one algorithm
 cargo test --workspace    # everything
 ```
 
-Notes and diagrams that cover several algorithms are in [`docs`](docs). `learning-series` holds Rust language exercises, and `decorator-macros` is the macro crate they use.
+Notes and diagrams that cover several algorithms are in [`docs`](docs).
 
 ## Add an algorithm
 
